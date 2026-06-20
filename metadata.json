@@ -1,0 +1,6 @@
+{
+  "name": "GrabTube",
+  "description": "Download YouTube videos or extract MP3 audio files quickly, plus generate dynamic summaries and study guides with Gemini AI companion features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
